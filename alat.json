@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "nama": "Laptop",
+    "kategori": "Komputer",
+    "spesifikasi": "Intel Core i5, RAM 8 GB, SSD 256 GB.",
+    "stok": 10,
+    "gambar": "image/laptop.jpg"
+  },
+  {
+    "id": 2,
+    "nama": "Proyektor",
+    "kategori": "Elektronik",
+    "spesifikasi": "Resolusi XGA, koneksi HDMI dan VGA.",
+    "stok": 4,
+    "gambar": "image/proyektor.jpg"
+  },
+  {
+    "id": 3,
+    "nama": "Router",
+    "kategori": "Jaringan",
+    "spesifikasi": "Wireless router dengan kecepatan 300 Mbps.",
+    "stok": 6,
+    "gambar": "image/router.jpg"
+  },
+  {
+    "id": 4,
+    "nama": "Switch Jaringan",
+    "kategori": "Jaringan",
+    "spesifikasi": "Switch jaringan dengan 8 port Ethernet.",
+    "stok": 5,
+    "gambar": "image/switch.jpg"
+  },
+  {
+    "id": 5,
+    "nama": "LAN Tester",
+    "kategori": "Jaringan",
+    "spesifikasi": "Alat penguji koneksi kabel RJ45 dan RJ11.",
+    "stok": 8,
+    "gambar": "image/lantester.jpg"
+  },
+  {
+    "id": 6,
+    "nama": "Multimeter",
+    "kategori": "Elektronik",
+    "spesifikasi": "Multimeter digital untuk pengukuran listrik.",
+    "stok": 5,
+    "gambar": "image/multimeter.jpg"
+  }
+]

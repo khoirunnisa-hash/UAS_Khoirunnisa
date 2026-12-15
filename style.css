@@ -1,0 +1,502 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 100px;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #f8faf6;
+  color: #34483a;
+  line-height: 1.7;
+}
+
+header {
+  background: #ffffff;
+  border-bottom: 1px solid #e1e9df;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+nav {
+  max-width: 1200px;
+  margin: auto;
+  padding: 18px 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: bold;
+  color: #34483a;
+  text-decoration: none;
+}
+
+.logo span {
+  color: #85a88a;
+}
+
+nav ul {
+  display: flex;
+  gap: 28px;
+  list-style: none;
+}
+
+nav ul a {
+  text-decoration: none;
+  color: #526457;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+nav ul a:hover {
+  color: #85a88a;
+}
+
+section {
+  max-width: 1200px;
+  margin: auto;
+  padding: 65px 30px;
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 45px;
+  min-height: 480px;
+}
+
+.label {
+  display: inline-block;
+  background: #e3ede0;
+  color: #52735a;
+  padding: 5px 15px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.hero h1 {
+  font-size: 46px;
+  line-height: 1.25;
+  margin: 20px 0;
+}
+
+.hero p {
+  color: #68766b;
+  margin-bottom: 30px;
+}
+
+.hero-image img {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+  border-radius: 22px;
+  background: #e3ede0;
+}
+
+.btn,
+.btn-outline {
+  display: inline-block;
+  padding: 12px 23px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn {
+  background: #64856a;
+  color: white;
+  border: 1px solid #64856a;
+}
+
+.btn:hover {
+  background: #496b50;
+}
+
+.btn-outline {
+  background: transparent;
+  color: #64856a;
+  border: 1px solid #64856a;
+  margin-left: 8px;
+}
+
+.btn-outline:hover {
+  background: #e3ede0;
+}
+
+.judul {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.judul h2 {
+  font-size: 32px;
+  margin: 10px 0;
+}
+
+.judul p {
+  color: #748078;
+  font-size: 15px;
+}
+
+.filter {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.filter input {
+  flex: 1;
+}
+
+.filter select {
+  width: 200px;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #d5e1d3;
+  border-radius: 8px;
+  background: white;
+  font-family: inherit;
+  font-size: 14px;
+  color: #34483a;
+  outline: none;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: #85a88a;
+  box-shadow: 0 0 0 3px #e3ede0;
+}
+
+#statusData {
+  font-size: 13px;
+  color: #68766b;
+  margin-bottom: 15px;
+}
+
+.katalog-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.card {
+  background: white;
+  border: 1px solid #e1e9df;
+  border-radius: 15px;
+  overflow: hidden;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px #34483a12;
+}
+
+.card img {
+  width: 100%;
+  height: 190px;
+  object-fit: contain;
+  background: #edf3ea;
+  padding: 15px;
+}
+
+.card-body {
+  padding: 20px;
+}
+
+.card-body h3 {
+  margin: 8px 0;
+}
+
+.card-body p {
+  font-size: 14px;
+  color: #68766b;
+  margin-bottom: 12px;
+}
+
+.kategori {
+  font-size: 12px;
+  color: #64856a;
+}
+
+.stok {
+  display: inline-block;
+  background: #e3ede0;
+  color: #416849;
+  padding: 4px 12px;
+  border-radius: 15px;
+  font-size: 12px;
+  margin-bottom: 15px;
+}
+
+.habis {
+  background: #f8e1e1;
+  color: #a94442;
+}
+
+.card .btn {
+  display: block;
+  width: 100%;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+form {
+  max-width: 850px;
+  margin: auto;
+  background: white;
+  border: 1px solid #e1e9df;
+  padding: 35px;
+  border-radius: 16px;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.form-group {
+  margin-bottom: 18px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 7px;
+}
+
+#pesan {
+  display: none;
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.sukses {
+  background: #e3ede0;
+  color: #416849;
+}
+
+.error {
+  background: #fbe5e5;
+  color: #a94442;
+}
+
+.table-container {
+  overflow-x: auto;
+  border: 1px solid #dce6d9;
+  border-radius: 12px;
+  background: white;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+th {
+  background: #dce9d9;
+  text-align: left;
+}
+
+th,
+td {
+  padding: 15px;
+  border-bottom: 1px solid #edf1eb;
+}
+
+.hapus {
+  background: #f5e2e2;
+  color: #a34b4b;
+  border: none;
+  padding: 7px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.kosong {
+  text-align: center;
+  color: #748078;
+}
+
+.panduan-list {
+  max-width: 850px;
+  margin: auto;
+}
+
+.panduan-item {
+  background: white;
+  border: 1px solid #dce6d9;
+  border-radius: 10px;
+  margin-bottom: 12px;
+  overflow: hidden;
+}
+
+.panduan-btn {
+  width: 100%;
+  padding: 18px;
+  border: none;
+  background: white;
+  color: #34483a;
+  font-size: 15px;
+  font-weight: 600;
+  text-align: left;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+}
+
+.panduan-isi {
+  display: none;
+  padding: 0 18px 18px;
+  color: #68766b;
+  font-size: 14px;
+}
+
+footer {
+  background: #dce9d9;
+  text-align: center;
+  padding: 35px 20px;
+}
+
+footer h3 {
+  font-size: 25px;
+  margin-bottom: 10px;
+}
+
+footer p {
+  font-size: 13px;
+  color: #526457;
+}
+
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  nav ul {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+  }
+
+  nav ul a {
+    font-size: 12px;
+  }
+
+  section {
+    padding: 40px 20px;
+  }
+
+  .hero {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .hero h1 {
+    font-size: 34px;
+  }
+
+  .hero-image img {
+    height: 250px;
+  }
+
+  .katalog-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .form-grid {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  form {
+    padding: 20px;
+  }
+
+  .filter {
+    flex-direction: column;
+  }
+
+  .filter select {
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .katalog-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .judul h2 {
+    font-size: 26px;
+  }
+
+  .hero h1 {
+    font-size: 30px;
+  }
+}
+main > section {
+  min-height: calc(100vh - 80px);
+}
+
+nav ul a {
+  padding: 8px 14px;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+nav ul a.active {
+  background: #e3ede0;
+  color: #416849;
+  font-weight: 600;
+}
+.navigasi-kembali {
+  max-width: 1200px;
+  margin: auto;
+  padding: 20px 30px 0;
+  display: none;
+}
+
+#btnKembali {
+  background: #e5efe3;
+  color: #52735a;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 15px;
+  font-size: 13px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#btnKembali:hover {
+  background: #cbdcc7;
+}

@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LabRent - Peminjaman Alat Laboratorium</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <a href="#beranda" class="logo">Lab<span>Rent.</span></a>
+
+        <ul>
+          <li><a href="#beranda">Beranda</a></li>
+          <li><a href="#katalog">Katalog Alat</a></li>
+          <li><a href="#peminjaman">Peminjaman</a></li>
+          <li><a href="#riwayat">Riwayat</a></li>
+          <li><a href="#panduan">Panduan</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Beranda -->
+      <section id="beranda" class="hero">
+        <div class="hero-text">
+          <span class="label">Laboratorium Komputer</span>
+
+          <h1>Peminjaman Alat Laboratorium Lebih Mudah.</h1>
+
+          <p>
+            Temukan peralatan laboratorium yang kamu butuhkan untuk menunjang
+            kegiatan praktikum dan pembelajaran. Cek ketersediaan dan ajukan
+            peminjaman secara online.
+          </p>
+
+          <a href="#katalog" class="btn">Lihat Katalog</a>
+          <a href="#peminjaman" class="btn-outline">Pinjam Alat</a>
+        </div>
+
+        <div class="hero-image">
+          <img src="image/laboratorium.jpg" alt="Laboratorium komputer" />
+        </div>
+      </section>
+
+      <!-- Katalog -->
+      <section id="katalog">
+        <div class="judul">
+          <span class="label">Peralatan Laboratorium</span>
+          <h2>Katalog Alat</h2>
+          <p>Pilih peralatan sesuai kebutuhan praktikum kamu.</p>
+        </div>
+
+        <div class="filter">
+          <input type="search" id="cariAlat" placeholder="Cari nama alat..." />
+
+          <select id="filterKategori">
+            <option value="semua">Semua Kategori</option>
+            <option value="Komputer">Komputer</option>
+            <option value="Jaringan">Jaringan</option>
+            <option value="Elektronik">Elektronik</option>
+          </select>
+        </div>
+
+        <p id="statusData" role="status"></p>
+
+        <div id="daftarAlat" class="katalog-grid"></div>
+      </section>
+
+      <!-- Formulir -->
+      <section id="peminjaman">
+        <div class="judul">
+          <span class="label">Pengajuan Peminjaman</span>
+          <h2>Formulir Peminjaman</h2>
+          <p>Lengkapi data berikut untuk meminjam alat.</p>
+        </div>
+
+        <form id="formPinjam" novalidate>
+          <div class="form-grid">
+            <div class="form-group">
+              <label for="nama">Nama Lengkap *</label>
+              <input
+                type="text"
+                id="nama"
+                placeholder="Masukkan nama lengkap"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="nim">NIM *</label>
+              <input type="text" id="nim" placeholder="Masukkan NIM" required />
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email *</label>
+              <input
+                type="email"
+                id="email"
+                placeholder="Masukkan email"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="telepon">Nomor HP *</label>
+              <input
+                type="tel"
+                id="telepon"
+                placeholder="08xxxxxxxxxx"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="alat">Pilihan Alat *</label>
+              <select id="alat" required>
+                <option value="">Pilih alat</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="jumlah">Jumlah *</label>
+              <input type="number" id="jumlah" min="1" value="1" required />
+            </div>
+
+            <div class="form-group">
+              <label for="tanggalPinjam">Tanggal Peminjaman *</label>
+              <input type="date" id="tanggalPinjam" required />
+            </div>
+
+            <div class="form-group">
+              <label for="tanggalKembali">Tanggal Pengembalian *</label>
+              <input type="date" id="tanggalKembali" required />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="keperluan">Keperluan Peminjaman *</label>
+            <textarea
+              id="keperluan"
+              rows="4"
+              placeholder="Jelaskan keperluan peminjaman"
+              required
+            ></textarea>
+          </div>
+
+          <p id="pesan" role="status"></p>
+
+          <button type="submit" class="btn">Ajukan Peminjaman</button>
+        </form>
+      </section>
+
+      <!-- Riwayat -->
+      <section id="riwayat">
+        <div class="judul">
+          <span class="label">Data Peminjaman</span>
+          <h2>Riwayat Peminjaman</h2>
+          <p>Daftar alat yang telah diajukan untuk dipinjam.</p>
+        </div>
+
+        <div class="table-container">
+          <table>
+            <thead>
+              <tr>
+                <th>No.</th>
+                <th>Nama</th>
+                <th>NIM</th>
+                <th>Alat</th>
+                <th>Jumlah</th>
+                <th>Tanggal Pinjam</th>
+                <th>Tanggal Kembali</th>
+                <th>Aksi</th>
+              </tr>
+            </thead>
+
+            <tbody id="tabelPinjam"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Panduan -->
+      <section id="panduan">
+        <div class="judul">
+          <span class="label">Informasi</span>
+          <h2>Panduan Peminjaman</h2>
+          <p>Perhatikan ketentuan sebelum meminjam alat.</p>
+        </div>
+
+        <div class="panduan-list">
+          <article class="panduan-item">
+            <button class="panduan-btn">
+              01. Persyaratan Peminjaman
+              <span>+</span>
+            </button>
+
+            <div class="panduan-isi">
+              <p>
+                Peminjam wajib berstatus mahasiswa aktif, memiliki kartu tanda
+                mahasiswa (KTM), serta mengisi identitas dan keperluan
+                peminjaman dengan benar. Peminjaman tidak diperbolehkan
+                menggunakan identitas orang lain.
+              </p>
+            </div>
+          </article>
+
+          <article class="panduan-item">
+            <button class="panduan-btn">
+              02. Prosedur Peminjaman
+              <span>+</span>
+            </button>
+
+            <div class="panduan-isi">
+              <p>
+                Pengajuan peminjaman dilakukan minimal satu hari sebelum
+                penggunaan alat. Peminjam wajib mengisi formulir secara lengkap
+                dan mendapatkan persetujuan dari petugas laboratorium sebelum
+                mengambil alat.
+              </p>
+            </div>
+          </article>
+
+          <article class="panduan-item">
+            <button class="panduan-btn">
+              03. Ketentuan Penggunaan Alat
+              <span>+</span>
+            </button>
+
+            <div class="panduan-isi">
+              <p>
+                Alat hanya boleh digunakan untuk keperluan akademik, praktikum,
+                dan kegiatan yang telah disetujui. Peminjam dilarang
+                memindahtangankan, membongkar, atau menggunakan alat di luar
+                keperluan yang diajukan tanpa izin petugas laboratorium.
+              </p>
+            </div>
+          </article>
+
+          <article class="panduan-item">
+            <button class="panduan-btn">
+              04. Tanggung Jawab Peminjam
+              <span>+</span>
+            </button>
+
+            <div class="panduan-isi">
+              <p>
+                Peminjam bertanggung jawab penuh atas keamanan, kebersihan, dan
+                kondisi alat selama masa peminjaman. Kerusakan atau kehilangan
+                alat wajib segera dilaporkan kepada petugas laboratorium.
+              </p>
+            </div>
+          </article>
+
+          <article class="panduan-item">
+            <button class="panduan-btn">
+              05. Ketentuan Pengembalian
+              <span>+</span>
+            </button>
+
+            <div class="panduan-isi">
+              <p>
+                Alat wajib dikembalikan tepat waktu dalam kondisi baik dan
+                lengkap beserta seluruh perlengkapannya. Petugas laboratorium
+                berhak melakukan pemeriksaan kondisi alat sebelum menerima
+                pengembalian. Perpanjangan waktu wajib mendapatkan persetujuan.
+              </p>
+            </div>
+          </article>
+
+          <article class="panduan-item">
+            <button class="panduan-btn">
+              06. Sanksi dan Pelanggaran
+              <span>+</span>
+            </button>
+
+            <div class="panduan-isi">
+              <p>
+                Peminjam yang terlambat mengembalikan alat dapat dikenakan
+                pembatasan hak peminjaman. Kerusakan akibat kelalaian atau
+                kehilangan alat menjadi tanggung jawab peminjam sesuai hasil
+                pemeriksaan dan ketentuan pengelola laboratorium.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+    <div class="navigasi-kembali">
+      <button id="btnKembali" type="button">&#8592; Kembali</button>
+    </div>
+
+    <footer>
+      <h3>LabRent.</h3>
+      <p>Sistem Peminjaman Alat Laboratorium</p>
+      <p>Project UAS Pemrograman Web 1</p>
+      <p>&copy; 2026 Khoirunnisa</p>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
