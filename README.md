@@ -80,7 +80,7 @@ disimpan secara lokal pada browser tanpa menggunakan database.
 
 ## Link Website
 
-Akan ditambahkan setelah publikasi GitHub Pages.
+[LabRent - Website Peminjaman Alat Laboratorium](https://khoirunnisa-hash.github.io/UAS_Khoirunnisa/)
 
 ## Screenshot Website
 
