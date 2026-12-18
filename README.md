@@ -92,8 +92,8 @@ Akan dilengkapi sesuai sumber gambar yang digunakan.
 
 ## Video Tutorial
 
-Link video tutorial akan ditambahkan.
-
+[Link video tutorial akan ditambahkan.
+](https://youtu.be/lsCsbwbyTho?si=8RWPhaQCVs3gCZit)
 ## Pengembang
 
 Khoirunnisa - 2026
