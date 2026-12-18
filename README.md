@@ -83,12 +83,20 @@ disimpan secara lokal pada browser tanpa menggunakan database.
 [LabRent - Website Peminjaman Alat Laboratorium](https://khoirunnisa-hash.github.io/UAS_Khoirunnisa/)
 
 ## Screenshot Website
+### 1. Halaman Beranda
+<img width="1917" height="928" alt="beranda" src="https://github.com/user-attachments/assets/07ed082c-0296-4845-b58d-451e4450594f" />
 
-Dokumentasi tampilan website akan ditambahkan.
+### 2. Halaman Katalog Alat
+<img width="1881" height="922" alt="katalog" src="https://github.com/user-attachments/assets/82f35aed-5e0b-473a-8b20-3f71c1a11e5c" />
 
-## Sumber Gambar
+### 3. Halaman Formulir Peminjaman
+<img width="1293" height="912" alt="formulir" src="https://github.com/user-attachments/assets/60402408-39ef-4e77-ad4d-729db9c5a97d" />
 
-Akan dilengkapi sesuai sumber gambar yang digunakan.
+### 4. Halaman Riwayat Peminjaman
+<img width="1427" height="766" alt="riwayat" src="https://github.com/user-attachments/assets/be415540-da5c-4e4c-8d23-fc6fcbecdc85" />
+
+### 5. Halaman Panduan Peminjaman
+<img width="1548" height="925" alt="panduan" src="https://github.com/user-attachments/assets/d0f7c415-e3cb-4f25-a0f3-b592b4f5ba00" />
 
 ## Video Tutorial
 
